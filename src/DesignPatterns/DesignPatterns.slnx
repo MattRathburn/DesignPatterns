@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/Behavioral Patterns/">
+    <File Path="Behavioral Patterns/README.md" />
+    <Project Path="Behavioral Patterns/ChainOfResponsibilityPattern/ChainOfResponsibilityPattern.csproj" />
+    <Project Path="Behavioral Patterns/StatePattern/StatePattern.csproj" />
+  </Folder>
+  <Folder Name="/Creational Patterns/">
+    <File Path="Creational Patterns/README.md" />
+    <Project Path="Creational Patterns/BuilderPattern/BuilderPattern.csproj" />
+    <Project Path="Creational Patterns/FactoryPattern/FactoryPattern.csproj" />
+    <Project Path="Creational Patterns/SingletonPattern/SingletonPattern.csproj" />
+  </Folder>
+  <Folder Name="/Structural Patterns/">
+    <File Path="Structural Patterns/README.md" />
+    <Project Path="Structural Patterns/AdapterPattern/AdapterPattern.csproj" />
+    <Project Path="Structural Patterns/DecoratorPattern/DecoratorPattern.csproj" />
+    <Project Path="Structural Patterns/ProxyPattern/ProxyPattern.csproj" />
+  </Folder>
+  <Project Path="DesignPatternsEntry/DesignPatternsEntry.csproj" />
+</Solution>
