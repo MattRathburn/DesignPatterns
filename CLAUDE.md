@@ -2,7 +2,7 @@
 
 A C# / .NET 10 repo for learning software design patterns and trying out AI coding techniques. Clarity matters more than production readiness.
 
-Each pattern is its own project in `src/DesignPatterns/{Behavioral,Creational,Structural} Patterns/<Name>Pattern/`. The solution is `src/DesignPatterns/DesignPatterns.slnx`. `DesignPatternsEntry` is a placeholder that only prints "Hello, World!".
+Each pattern has its own directory inside its parent type's directory: `src/DesignPatterns/{Behavioral,Creational,Structural} Patterns/<Name>Pattern/`. It has its own project there, or several if the pattern needs them. The solution is `src/DesignPatterns/DesignPatterns.slnx`. `DesignPatternsEntry` is a placeholder that only prints "Hello, World!".
 
 ## Commands
 
@@ -25,7 +25,7 @@ dotnet run --no-build --project "src/DesignPatterns/Behavioral Patterns/StatePat
 
 ## Rules
 
-- **Patterns are independent**: a pattern project never references another pattern project.
+- **Patterns are independent**: a project never references another pattern's project. Projects within the same pattern may reference each other.
 - **Simplicity**: one type per file, and no types beyond the pattern's own participants and its demo. An interface or abstract class belongs only where the pattern calls for one.
 - **Counter-examples are deliberate**: `SingletonDoNotUse` shows what not to do. Don't fix it.
 - **Explain the why**: when you add or change a pattern, tell the user which problem it solves, which class plays which role, and when not to use it.
@@ -34,11 +34,12 @@ dotnet run --no-build --project "src/DesignPatterns/Behavioral Patterns/StatePat
 
 Copy the shape of the nearest existing pattern; `StatePattern` is a complete small one.
 
-1. Create `<Name>Pattern/` in its category folder, with a `net10.0` project and a `Program.cs` that demonstrates it.
-2. Add the project to its category folder in `DesignPatterns.slnx`.
-3. Add a `README.md` that covers the participants and uses, like the one in `ChainOfResponsibilityPattern`.
-4. Link the pattern from the root `README.md`.
-5. Build it and run its demo.
+1. Create a new branch from `main`, such as `pattern/observer`. Never develop a new pattern directly on `main`.
+2. Create `<Name>Pattern/` in its parent type's directory, with a `net10.0` project and a `Program.cs` that demonstrates it. If the pattern needs more than one project, give each its own subdirectory of `<Name>Pattern/` and put no `.csproj` directly in `<Name>Pattern/`, because it would also compile the files in the subdirectories.
+3. Add every project to its parent type's folder in `DesignPatterns.slnx`.
+4. Add a `README.md` that covers the participants and uses, like the one in `ChainOfResponsibilityPattern`.
+5. Link the pattern from the root `README.md`.
+6. Build it and run its demo.
 
 <!--
 Adapted from https://github.com/m-jovanovic/modular-monolith/blob/main/AGENTS.md
