@@ -13,7 +13,7 @@ This repository is for me, and others who may be lurking, to better understand s
 - [Adapter Pattern](https://github.com/MattRathburn/DesignPatterns/tree/main/src/DesignPatterns/Structural%20Patterns/AdapterPattern)
 - Bridge Pattern
 - Composite Pattern
-- Decorator Pattern
+- [Decorator Pattern](https://github.com/MattRathburn/DesignPatterns/tree/main/src/DesignPatterns/Structural%20Patterns/DecoratorPattern)
 - Facade Pattern
 - Flyweight Pattern
 - [Proxy Pattern](https://github.com/MattRathburn/DesignPatterns/tree/main/src/DesignPatterns/Structural%20Patterns/ProxyPattern)
