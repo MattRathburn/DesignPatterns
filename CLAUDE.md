@@ -9,17 +9,11 @@ Each pattern has its own directory inside its parent type's directory: `src/Desi
 Run from the repo root. Quote the paths: the category folders contain spaces.
 
 ```sh
-dotnet build "src/DesignPatterns/Behavioral Patterns/StatePattern"   # one pattern
-dotnet build src/DesignPatterns/DesignPatterns.slnx                  # everything
+dotnet run --project "src/DesignPatterns/Behavioral Patterns/StatePattern"   # build and run one pattern
+dotnet build src/DesignPatterns/DesignPatterns.slnx                          # build everything
 ```
 
-Pattern projects are libraries, so a plain `dotnet run` refuses them. To run a demo's `Program.cs`, rebuild it as an executable first:
-
-```sh
-dotnet build "src/DesignPatterns/Behavioral Patterns/StatePattern" --no-incremental -p:OutputType=Exe
-dotnet run --no-build --project "src/DesignPatterns/Behavioral Patterns/StatePattern" -p:OutputType=Exe
-```
-
+- `SingletonPattern` and `FactoryPattern` are libraries because they have no demo yet, so `dotnet run` refuses them.
 - The Builder and Chain of Responsibility demos end with `Console.ReadKey()`, which throws when input is redirected, as it is for an agent. An exception there, after the demo output, is not a bug in the pattern.
 - There are no tests. Verify a change by building its project and running its demo.
 
@@ -35,7 +29,7 @@ dotnet run --no-build --project "src/DesignPatterns/Behavioral Patterns/StatePat
 Copy the shape of the nearest existing pattern; `StatePattern` is a complete small one.
 
 1. Create a new branch from `main`, such as `pattern/observer`. Never develop a new pattern directly on `main`.
-2. Create `<Name>Pattern/` in its parent type's directory, with a `net10.0` project and a `Program.cs` that demonstrates it. If the pattern needs more than one project, give each its own subdirectory of `<Name>Pattern/` and put no `.csproj` directly in `<Name>Pattern/`, because it would also compile the files in the subdirectories.
+2. Create `<Name>Pattern/` in its parent type's directory, with a `net10.0` project whose `OutputType` is `Exe` and a `Program.cs` that demonstrates it. If the pattern needs more than one project, give each its own subdirectory of `<Name>Pattern/` and put no `.csproj` directly in `<Name>Pattern/`, because it would also compile the files in the subdirectories.
 3. Add every project to its parent type's folder in `DesignPatterns.slnx`.
 4. Add a `README.md` that covers the participants and uses, like the one in `ChainOfResponsibilityPattern`.
 5. Link the pattern from the root `README.md`.
