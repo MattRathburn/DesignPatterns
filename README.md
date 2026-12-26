@@ -30,3 +30,8 @@ This repository is for me, and others who may be lurking, to better understand s
 - Template Method
 - Strategy Pattern
 - Visitor Pattern
+
+# Architectural Patterns
+- Repository Pattern
+- Unit of Work Pattern
+- CQRS Pattern

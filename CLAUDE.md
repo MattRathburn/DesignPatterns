@@ -2,7 +2,7 @@
 
 A C# / .NET 10 repo for learning software design patterns and trying out AI coding techniques. Clarity matters more than production readiness.
 
-Each pattern has its own directory inside its parent type's directory: `src/DesignPatterns/{Behavioral,Creational,Structural} Patterns/<Name>Pattern/`. It has its own project there, or several if the pattern needs them. The solution is `src/DesignPatterns/DesignPatterns.slnx`. `DesignPatternsEntry` is a placeholder that only prints "Hello, World!".
+Each pattern has its own directory inside its parent type's directory: `src/DesignPatterns/{Architectural,Behavioral,Creational,Structural} Patterns/<Name>Pattern/`. It has its own project there, or several if the pattern needs them. The solution is `src/DesignPatterns/DesignPatterns.slnx`. `DesignPatternsEntry` is a placeholder that only prints "Hello, World!".
 
 ## Commands
 

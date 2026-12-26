@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Architectural Patterns/">
+    <File Path="Architectural Patterns/README.md" />
+  </Folder>
   <Folder Name="/Behavioral Patterns/">
     <File Path="Behavioral Patterns/README.md" />
     <Project Path="Behavioral Patterns/ChainOfResponsibilityPattern/ChainOfResponsibilityPattern.csproj" />
