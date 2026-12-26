@@ -40,14 +40,10 @@ Copy the shape of the nearest existing pattern; `StatePattern` is a complete sma
 4. Link the pattern from the root `README.md`.
 5. Build it and run its demo.
 
-## Git workflow
-
-The GitHub default branch is `master`, but the latest work is on `main`. Check which one the user wants before opening a pull request.
-
 <!--
 Adapted from https://github.com/m-jovanovic/modular-monolith/blob/main/AGENTS.md
 
-Kept, adapted to this repo: the overall layout (overview, commands, rules, git workflow),
+Kept, adapted to this repo: the overall layout (overview, commands, rules),
 "verify what you changed", the simplicity rule, and "copy the nearest existing example".
 
 Left out:
