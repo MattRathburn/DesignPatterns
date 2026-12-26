@@ -28,7 +28,7 @@ This repository is for me, and others who may be lurking, to better understand s
 - Memento Pattern
 - [State Pattern](https://github.com/MattRathburn/DesignPatterns/tree/main/src/DesignPatterns/Behavioral%20Patterns/StatePattern)
 - Template Method
-- Strategy Pattern
+- [Strategy Pattern](https://github.com/MattRathburn/DesignPatterns/tree/main/src/DesignPatterns/Behavioral%20Patterns/StrategyPattern)
 - Visitor Pattern
 
 # Architectural Patterns
