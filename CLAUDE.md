@@ -13,7 +13,7 @@ dotnet run --project "src/DesignPatterns/Behavioral Patterns/StatePattern"   # b
 dotnet build src/DesignPatterns/DesignPatterns.slnx                          # build everything
 ```
 
-- `SingletonPattern` and `FactoryPattern` are libraries because they have no demo yet, so `dotnet run` refuses them.
+- `SingletonPattern` is a library because it has no demo yet, so `dotnet run` refuses it.
 - The Builder and Chain of Responsibility demos end with `Console.ReadKey()`, which throws when input is redirected, as it is for an agent. An exception there, after the demo output, is not a bug in the pattern.
 - There are no tests. Verify a change by building its project and running its demo.
 
