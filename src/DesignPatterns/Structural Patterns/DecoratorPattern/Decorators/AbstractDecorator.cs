@@ -20,4 +20,14 @@ public abstract class AbstractDecorator : Beverage
     {
         _beverage.Display();
     }
+
+    public override decimal Cost()
+    {
+        return _beverage.Cost();
+    }
+
+    public override string GetDescription()
+    {
+        return _beverage.GetDescription();
+    }
 }

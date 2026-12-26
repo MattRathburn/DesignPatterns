@@ -2,23 +2,26 @@
 
 namespace DecoratorPattern.Decorators
 {
-    public class MochaDecorator : Beverage
+    public class MochaDecorator : AbstractDecorator
     {
-        private Beverage beverage;
-
-        public MochaDecorator(Beverage beverage)
+        public MochaDecorator(Beverage beverage) : base(beverage)
         {
-            this.beverage = beverage;
         }
 
         public override void Display()
         {
-            throw new NotImplementedException();
+            base.Display();
+            Console.WriteLine("Added: Mocha");
         }
 
-        public override object Cost()
+        public override decimal Cost()
         {
-            throw new NotImplementedException();
+            return base.Cost() + 0.75m;
+        }
+
+        public override string GetDescription()
+        {
+            return $"{base.GetDescription()}, Mocha";
         }
     }
 }

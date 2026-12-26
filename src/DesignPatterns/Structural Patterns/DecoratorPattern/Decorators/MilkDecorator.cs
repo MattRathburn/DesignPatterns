@@ -2,23 +2,26 @@
 
 namespace DecoratorPattern.Decorators
 {
-    public class MilkDecorator : Beverage
+    public class MilkDecorator : AbstractDecorator
     {
-        private Beverage beverage;
-
-        public MilkDecorator(Beverage beverage)
+        public MilkDecorator(Beverage beverage) : base(beverage)
         {
-            this.beverage = beverage;
         }
 
         public override void Display()
         {
-            throw new NotImplementedException();
+            base.Display();
+            Console.WriteLine("Added: Milk");
         }
 
-        public override object Cost()
+        public override decimal Cost()
         {
-            throw new NotImplementedException();
+            return base.Cost() + 0.50m;
+        }
+
+        public override string GetDescription()
+        {
+            return $"{base.GetDescription()}, Milk";
         }
     }
 }

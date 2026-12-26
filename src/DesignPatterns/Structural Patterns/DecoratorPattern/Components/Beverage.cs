@@ -4,10 +4,7 @@ namespace DecoratorPattern.Components;
 public abstract class Beverage
 {
     public abstract void Display();
-    public abstract object Cost();
+    public abstract decimal Cost();
 
-    public object GetDescription()
-    {
-        throw new NotImplementedException();
-    }
+    public abstract string GetDescription();
 }

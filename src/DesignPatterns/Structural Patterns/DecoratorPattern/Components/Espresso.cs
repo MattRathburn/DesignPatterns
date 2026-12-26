@@ -16,9 +16,14 @@ public class Espresso : Beverage
         _description = description;
     }
 
-    public override object Cost()
+    public override decimal Cost()
     {
-        throw new NotImplementedException();
+        return 2.00m;
+    }
+
+    public override string GetDescription()
+    {
+        return _description;
     }
 
     public override void Display()

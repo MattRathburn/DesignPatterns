@@ -1,4 +1,5 @@
 ﻿using DecoratorPattern.Components;
+using DecoratorPattern.Decorators;
 
 namespace DecoratorPattern
 {

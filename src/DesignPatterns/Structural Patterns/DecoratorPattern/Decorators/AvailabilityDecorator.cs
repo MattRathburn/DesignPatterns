@@ -39,9 +39,4 @@ public class AvailabilityDecorator : AbstractDecorator
             Console.WriteLine($"Ordered by: {cust}");
         }
     }
-
-    public override object Cost()
-    {
-        throw new NotImplementedException();
-    }
 }
