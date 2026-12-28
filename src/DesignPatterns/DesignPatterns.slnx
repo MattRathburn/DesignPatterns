@@ -16,7 +16,8 @@
   </Folder>
   <Folder Name="/Structural Patterns/">
     <File Path="Structural Patterns/README.md" />
-    <Project Path="Structural Patterns/AdapterPattern/AdapterPattern.csproj" />
+    <Project Path="Structural Patterns/AdapterPattern/AcmePay/AcmePay.csproj" />
+    <Project Path="Structural Patterns/AdapterPattern/AdapterPattern/AdapterPattern.csproj" />
     <Project Path="Structural Patterns/DecoratorPattern/DecoratorPattern.csproj" />
     <Project Path="Structural Patterns/ProxyPattern/ProxyPattern.csproj" />
   </Folder>

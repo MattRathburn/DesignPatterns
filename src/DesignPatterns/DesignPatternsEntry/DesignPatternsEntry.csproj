@@ -12,7 +12,7 @@
     <ProjectReference Include="..\Behavioral Patterns\StatePattern\StatePattern.csproj" />
     <ProjectReference Include="..\Creational Patterns\BuilderPattern\BuilderPattern.csproj" />
     <ProjectReference Include="..\Creational Patterns\SingletonPattern\SingletonPattern.csproj" />
-    <ProjectReference Include="..\Structural Patterns\AdapterPattern\AdapterPattern.csproj" />
+    <ProjectReference Include="..\Structural Patterns\AdapterPattern\AdapterPattern\AdapterPattern.csproj" />
     <ProjectReference Include="..\Structural Patterns\ProxyPattern\ProxyPattern.csproj" />
   </ItemGroup>
 
