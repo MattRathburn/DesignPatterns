@@ -20,7 +20,7 @@ This repository is for me, and others who may be lurking, to better understand s
 
 # Behavioral Patterns
 - [Chain of Responsibility Pattern](https://github.com/MattRathburn/DesignPatterns/tree/main/src/DesignPatterns/Behavioral%20Patterns/ChainOfResponsibilityPattern)
-- Observer Pattern
+- [Observer Pattern](https://github.com/MattRathburn/DesignPatterns/tree/main/src/DesignPatterns/Behavioral%20Patterns/ObserverPattern)
 - Interpreter Pattern
 - Command Pattern
 - Iterator Pattern

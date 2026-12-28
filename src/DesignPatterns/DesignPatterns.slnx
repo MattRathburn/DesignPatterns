@@ -5,6 +5,7 @@
   <Folder Name="/Behavioral Patterns/">
     <File Path="Behavioral Patterns/README.md" />
     <Project Path="Behavioral Patterns/ChainOfResponsibilityPattern/ChainOfResponsibilityPattern.csproj" />
+    <Project Path="Behavioral Patterns/ObserverPattern/ObserverPattern.csproj" />
     <Project Path="Behavioral Patterns/StatePattern/StatePattern.csproj" />
     <Project Path="Behavioral Patterns/StrategyPattern/StrategyPattern.csproj" />
   </Folder>
