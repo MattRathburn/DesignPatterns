@@ -20,6 +20,7 @@
     <Project Path="Structural Patterns/AdapterPattern/AcmePay/AcmePay.csproj" />
     <Project Path="Structural Patterns/AdapterPattern/AdapterPattern/AdapterPattern.csproj" />
     <Project Path="Structural Patterns/DecoratorPattern/DecoratorPattern.csproj" />
+    <Project Path="Structural Patterns/FacadePattern/FacadePattern.csproj" />
     <Project Path="Structural Patterns/ProxyPattern/ProxyPattern.csproj" />
   </Folder>
   <Project Path="DesignPatternsEntry/DesignPatternsEntry.csproj" />

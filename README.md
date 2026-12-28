@@ -14,7 +14,7 @@ This repository is for me, and others who may be lurking, to better understand s
 - Bridge Pattern
 - Composite Pattern
 - [Decorator Pattern](https://github.com/MattRathburn/DesignPatterns/tree/main/src/DesignPatterns/Structural%20Patterns/DecoratorPattern)
-- Facade Pattern
+- [Facade Pattern](https://github.com/MattRathburn/DesignPatterns/tree/main/src/DesignPatterns/Structural%20Patterns/FacadePattern)
 - Flyweight Pattern
 - [Proxy Pattern](https://github.com/MattRathburn/DesignPatterns/tree/main/src/DesignPatterns/Structural%20Patterns/ProxyPattern)
 
